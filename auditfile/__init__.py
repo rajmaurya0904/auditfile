@@ -1,7 +1,3 @@
-"""Auditfile
-
-Scans package.json, requirements.txt, and Go modules for abandoned or orphaned open-
-source maintainer takeovers.
-"""
+"""Auditfile package initialization."""
 
 __version__ = "0.1.0"
